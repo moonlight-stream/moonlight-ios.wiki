@@ -23,10 +23,9 @@ Troubleshooting guide for Moonlight issues. Look at the troubleshooting steps fo
 6. Uninstall GeForce drivers, reboot, clean install GeForce drivers, and reboot again.
 
 ### Video is choppy or laggy
-1. Try streaming with Bluetooth disabled to see if your device has the Bluetooth issue detailed below.
-2. Make sure your device is connected on 5 GHz and your PC is wired to your router.
-3. Lower the bitrate slider.
-4. Try using 720p30 which has the lowest requirements.
+1. Make sure your device is connected on 5 GHz and your PC is wired to your router.
+2. Lower the bitrate slider.
+3. Try using 720p30 which has the lowest requirements.
 
 ### Apps crash when launched by Moonlight
 1. Uninstall GeForce drivers, reboot, clean install GeForce drivers, and reboot again.
