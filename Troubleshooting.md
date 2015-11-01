@@ -1,11 +1,9 @@
 Troubleshooting guide for Moonlight issues. Look at the troubleshooting steps for each of the following issues: 
 
-* [Moonlight crashes](https://github.com/moonlight-stream/moonlight-ios/wiki/Troubleshooting#moonlight-crashes)
 * [Can't pair or stream at all](https://github.com/moonlight-stream/moonlight-ios/wiki/Troubleshooting#cant-pair-or-stream-at-all)
 * [No video displayed on device](https://github.com/moonlight-stream/moonlight-ios/wiki/Troubleshooting#no-video-displayed-on-device)
 * [Video is choppy or laggy](https://github.com/moonlight-stream/moonlight-ios/wiki/Troubleshooting#video-is-choppy-or-laggy)
 * [Apps crash when launched by Moonlight](https://github.com/moonlight-stream/moonlight-ios/wiki/Troubleshooting#apps-crash-when-launched-by-moonlight)
-* [Bluetooth-related streaming issues](https://github.com/moonlight-stream/moonlight-ios/wiki/Troubleshooting#bluetooth-related-streaming-issues)
 
 ### Can't pair or stream at all
 1. Reboot your PC and device.
